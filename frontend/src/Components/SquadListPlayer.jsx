@@ -5,11 +5,11 @@ function SquadListPlayer(props) {
   const elementColor = props.isHome ? 'blue' : 'red';
 
   function selectPlayer() {
-    if(props.isSelected(props.data["playerId"])) {
-      props.deselectPlayer(props.data["playerId"]);
+    if(props.isSelected(props.data["player_id"])) {
+      props.deselectPlayer(props.data["player_id"]);
     }
     else {
-      props.selectPlayer(props.data["playerId"]);
+      props.selectPlayer(props.data["player_id"]);
     }
     setMouseEntered(false);
   }
@@ -20,7 +20,7 @@ function SquadListPlayer(props) {
       onMouseLeave={() => setMouseEntered(false)} 
       onMouseDown={() => selectPlayer()}
       style={{
-        backgroundColor: (props.isSelected(props.data['playerId'])) ? (mouseEntered ? 'yellow' : elementColor) : (mouseEntered ? 'yellow' : 'black')
+        backgroundColor: (props.isSelected(props.data['player_id'])) ? (mouseEntered ? 'yellow' : elementColor) : (mouseEntered ? 'yellow' : 'black')
       }}
     >
       <p>{props.data["name"]}</p>

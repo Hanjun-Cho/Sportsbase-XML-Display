@@ -12,7 +12,7 @@ function SquadList(props) {
       {
         props.squadList.map(player => {
           return <SquadListPlayer 
-            key={player['playerId']} 
+            key={player['player_id']} 
             data={player} 
             isHome={props.isHome} 
             selectPlayer={props.selectPlayer}

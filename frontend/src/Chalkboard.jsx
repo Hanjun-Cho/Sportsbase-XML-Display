@@ -88,7 +88,7 @@ function Chalkboard(props) {
           window={windowDimensions} 
           pitchContainerRect={pitchContainerRect} 
           passData={passData} teamData={teamData} 
-          playerData={props.matchData['matchCentreData']['playerIdNameDictionary']}
+          playerData={[...props.matchData['home_players'], ...props.matchData['away_players']]}
           selectedPlayers={selectedPlayers}
         />
       </div>

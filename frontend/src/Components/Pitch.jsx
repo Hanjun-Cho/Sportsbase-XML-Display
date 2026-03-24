@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import './Pitch.css';
 import PitchBackgroud from './PitchBackground';
-import PassMap from './PassMap'
+import PassMap from './PassMap/PassMap'
 
 
 function Pitch(props) {
